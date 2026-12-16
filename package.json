@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@monaco-editor/react": "^4.7.0",
+    "lucide-react": "^1.91.0",
+    "pyodide": "^314.0.8"
+  }
+}
